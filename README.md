@@ -4,7 +4,7 @@ A lightweight browser-based virtual phone. This standalone demo uses sample data
 
 ## Play the demo
 
-[Open Virtual Phone 1.0](https://virtual-phone-demo.authorjeremyahenry03.chatgpt.site) (private review; requires the owner's ChatGPT sign-in).
+[Open Virtual Phone 1.0](https://virtual-phone-demo.authorjeremyahenry03.chatgpt.site) (public demo, no sign-in required).
 
 ## Run locally
 
