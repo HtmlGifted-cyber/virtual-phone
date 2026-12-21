@@ -2,6 +2,10 @@
 
 A lightweight browser-based virtual phone. This standalone demo uses sample data and does not require a Tech Lab account, an Android emulator, or a build step.
 
+## Play the demo
+
+[Open Virtual Phone 1.0](https://virtual-phone-demo.authorjeremyahenry03.chatgpt.site) (private review; requires the owner's ChatGPT sign-in).
+
 ## Run locally
 
 From this folder, run:
